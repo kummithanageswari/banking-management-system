@@ -1,5 +1,3 @@
-# banking-management-system
-
 # Banking Management System
 
 ## Project Overview
